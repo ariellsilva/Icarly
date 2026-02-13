@@ -6,12 +6,6 @@ O objetivo foi recriar a energia caótica, colorida e criativa do universo da s�
 
 ---
 
-## 🚀 Demonstração
-
-🔗 Em breve via GitHub Pages  
-
----
-
 ## 🎨 Sobre o Projeto
 
 O site apresenta:
