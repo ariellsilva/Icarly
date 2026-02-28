@@ -87,7 +87,7 @@ Esse projeto faz parte do meu processo de aprendizado em **desenvolvimento front
 
 ## 👩‍💻 Autora
 
-Desenvolvido por **Arielle Silva** 💜  
+Desenvolvido por **Ariell Silva** 💜  
 
 🔗 [LinkedIn](https://www.linkedin.com/in/ariellsilva)  
 
